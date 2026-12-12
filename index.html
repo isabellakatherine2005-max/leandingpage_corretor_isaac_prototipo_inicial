@@ -4,9 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#123a2c" />
+<<<<<<< HEAD
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; media-src 'self' https://videos.pexels.com; connect-src 'self'" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+=======
+>>>>>>> ee3e7a5ead9ec812a55b3cb65c2ec0e870bfb2e5
   <meta name="description" content="Isaac Ferreira: curadoria patrimonial que une conhecimento de mercado, atenção aos detalhes e relações de confiança em São Paulo." />
   <meta property="og:title" content="Sua janela para um novo jeito de viver | Isaac Ferreira" />
   <meta property="og:description" content="Curadoria patrimonial que une conhecimento de mercado, atenção aos detalhes e relações de confiança." />
@@ -704,7 +707,11 @@
             <div class="contact-details">
               <a class="contact-detail js-phone" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.2 10a16 16 0 0 0 6 6l1.7-1.8a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 1.8Z"/></svg><span data-phone>(41) 99999-9999</span></a>
               <div class="contact-detail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-region>São Paulo e região</span></div>
+<<<<<<< HEAD
               <a class="contact-detail js-instagram" href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span data-instagram>@seuinstagram</span></a>
+=======
+              <a class="contact-detail js-instagram" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span data-instagram>@seuinstagram</span></a>
+>>>>>>> ee3e7a5ead9ec812a55b3cb65c2ec0e870bfb2e5
             </div>
           </div>
           <form class="contact-form" id="leadForm" novalidate>
@@ -849,6 +856,23 @@
           { title: 'Que imóvel você procura?', qs: [
             { id: 'type', q: 'Tipo de imóvel', label: 'Tipo', opts: TYPES },
             { id: 'region', q: 'Onde você procura?', label: 'Região', type: 'place', ph: 'Bairros de preferência' } ] },
+<<<<<<< HEAD
+=======
+          { title: 'Momento e orçamento', qs: [
+            { id: 'timeline', q: 'Quando pretende comprar?', label: 'Prazo', opts: [
+              ['Até 30 dias', 30, 'prazo curto (até 30 dias)'], ['Entre 1 e 3 meses', 22, 'prazo de 1 a 3 meses'], ['Entre 3 e 6 meses', 12],
+              ['Mais de 6 meses', 4], ['Estou só pesquisando', 0, '', 'ainda pesquisando']] },
+            { id: 'budget', q: 'Faixa de investimento', label: 'Orçamento', opts: BANDS } ] },
+          { title: 'Pagamento e documentação', qs: [
+            { id: 'payment', q: 'Como pretende pagar?', label: 'Pagamento', opts: [
+              ['À vista', 25, 'pagamento à vista'], ['Parte à vista, parte financiada', 16, 'tem entrada'], ['Financiamento', 14, 'financiamento'],
+              ['FGTS + financiamento', 14, 'financiamento com FGTS'], ['Consórcio', 8], ['Ainda preciso de orientação', 3, '', 'precisa de orientação sobre pagamento']] },
+            { id: 'funds', q: 'Como está sua situação financeira e documental?', label: 'Situação', opts: [
+              ['Recursos disponíveis ou crédito pré-aprovado', 20, 'recursos ou crédito já confirmados'],
+              ['Documentos em dia, sem simulação ainda', 12, 'documentação em dia'],
+              ['Preciso de ajuda para organizar', 5, '', 'precisa de apoio com crédito e documentos'],
+              ['Ainda não sei', 0, '', 'situação financeira indefinida']] } ] }
+>>>>>>> ee3e7a5ead9ec812a55b3cb65c2ec0e870bfb2e5
         ],
         invest: [
           { title: 'O que você quer comprar?', qs: [
@@ -924,8 +948,13 @@
     $('.hero').style.setProperty('--hero-fallback', `url("${ASSETS.skyline}")`);   // aparece se a foto principal não carregar
     $$('img[data-service-img]').forEach(img => { const u = (SITE_CONFIG.images.services || {})[img.dataset.serviceImg]; if (u) img.src = u; else img.remove(); });
     $$('img[data-img]').forEach(img => { img.src = SITE_CONFIG.images[img.dataset.img]; img.alt = `Retrato de ${SITE_CONFIG.name}, corretor de imóveis`; });
+<<<<<<< HEAD
     $$('.js-whatsapp').forEach(a => { a.href = whatsappUrl(a.dataset.message); a.target = '_blank'; a.rel = 'noopener noreferrer'; });
     const phoneLink = $('.js-phone'); phoneLink.href = `https://wa.me/${digits}`; phoneLink.target = '_blank'; phoneLink.rel = 'noopener noreferrer';
+=======
+    $$('.js-whatsapp').forEach(a => { a.href = whatsappUrl(a.dataset.message); a.target = '_blank'; a.rel = 'noopener'; });
+    const phoneLink = $('.js-phone'); phoneLink.href = `https://wa.me/${digits}`; phoneLink.target = '_blank'; phoneLink.rel = 'noopener';
+>>>>>>> ee3e7a5ead9ec812a55b3cb65c2ec0e870bfb2e5
     $('.js-instagram').href = SITE_CONFIG.instagramUrl;
 
     // SEO: JSON-LD gerado a partir do SITE_CONFIG
@@ -1318,7 +1347,11 @@
         <p class="wiz-lede">Sua mensagem foi organizada. Falta só um passo: abra o WhatsApp e toque em enviar para o Isaac receber seu resumo.</p>
         <dl class="review">${summary.map(r => `<div class="review-row"><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>
         <div class="result-actions">
+<<<<<<< HEAD
           <a class="btn btn-whatsapp" id="resOpen" href="${url}" target="_blank" rel="noopener noreferrer">Abrir WhatsApp <span aria-hidden="true">↗</span></a>
+=======
+          <a class="btn btn-whatsapp" id="resOpen" href="${url}" target="_blank" rel="noopener">Abrir WhatsApp <span aria-hidden="true">↗</span></a>
+>>>>>>> ee3e7a5ead9ec812a55b3cb65c2ec0e870bfb2e5
           <button class="btn btn-ghost" type="button" id="resCopy">Copiar mensagem</button>
         </div>
         <details><summary>Ver a mensagem completa</summary><pre>${esc(lastMessage)}</pre></details>
